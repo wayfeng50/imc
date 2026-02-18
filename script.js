@@ -9,6 +9,10 @@ function imc() {
     let B = parseFloat(altura.value)
     let total = A / (B*B)
     resultado.innerText = total
+
+    if (isNaN(A) || isNaN(B)) {
+        alert ("ingrese peso o altura valido")
+    }
     
     if (total <= 16 ) {
         estado.innerText = "severa"
